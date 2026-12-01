@@ -2,7 +2,7 @@
   "name": "monthlet",
   "displayName": "monthlet",
   "description": "Search, read and edit the notes in your local monthlet vault from Claude. Requires the monthlet app to be running with its MCP server turned on.",
-  "version": "1.2.1",
+  "version": "1.4.0",
   "author": {
     "name": "t27d",
     "url": "https://monthlet.ai"

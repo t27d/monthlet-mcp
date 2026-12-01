@@ -37,6 +37,8 @@ Install **monthlet** from the Claude plugin directory, or from this repository i
 
 The plugin runs `node ${CLAUDE_PLUGIN_ROOT}/monthlet-mcp.cjs`.
 
+The plugin also includes an Agent Skill, [`skills/monthlet/SKILL.md`](skills/monthlet/SKILL.md). It tells the agent to change notes through the MCP tools instead of writing the `.html` files directly, which tool to use for finding, reading and editing, how to pass `version` when editing, and to ask you to turn on a switch rather than work around it. Other agents that read Agent Skills can use the same file: copy the `skills/monthlet` folder to where that agent looks for skills.
+
 ### Claude Code, by hand
 
 Clone this repository, then:
